@@ -17,6 +17,7 @@
     <RepositoryUrl>https://github.com/ela-compil/BACnet</RepositoryUrl>
     <PackageIcon>logo.png</PackageIcon>
     <PackageIconUrl>https://raw.githubusercontent.com/ela-compil/BACnet/master/logo.png</PackageIconUrl>
+		<Version>1.1.7</Version>
   </PropertyGroup>
   
   <ItemGroup>
